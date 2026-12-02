@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #14263F;
+    --bg-secondary: #133B34;
+    --surface: #3C2739;
+    --accent: #E7C3CC;
+    --danger: #6E0F2E;
+    --warning: #E1D488;
+    --text-primary: #F5F0F2;
+    --text-secondary: #B8A8AF;
+  }
+  
+  body {
+    @apply bg-primary text-textPrimary font-sans antialiased m-0 p-0 overflow-hidden;
+  }
+}
